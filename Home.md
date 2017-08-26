@@ -1,5 +1,4 @@
 如何安装MAET ERP电子沙盘?
 1. clone整个项目，然后编译运行。
-2. 下载编译好的服务端文件并运行。
+2. [下载编译好的服务端文件并运行](https://github.com/cainsyake/erp/wiki/%E5%B7%B2%E7%BC%96%E8%AF%91%E6%9C%8D%E5%8A%A1%E7%AB%AF%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)。
 
-[服务端文件下载地址](http://bb-1252421604.cosgz.myqcloud.com/app/erp-1.0.0-BASE.jar)
