@@ -6,3 +6,6 @@
 ## 平台简介和使用说明
 [点此查看](https://github.com/cainsyake/erp/wiki/%E5%B9%B3%E5%8F%B0%E7%AE%80%E4%BB%8B)
 
+## 设计开发记录
+[点此阅览](https://github.com/cainsyake/erp/wiki/%E8%AE%BE%E8%AE%A1%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95)
+
